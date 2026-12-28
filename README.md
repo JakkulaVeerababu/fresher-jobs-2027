@@ -204,6 +204,7 @@ Job URLs expire quickly. Use these sources to find fresh postings every day:
 
 - [github.com/speedyapply/2027-SWE-College-Jobs](https://github.com/speedyapply/2027-SWE-College-Jobs) — Updated daily, includes internship and new grad tracks
 - [github.com/samiranghosh04/new-grad-tech-roles--india](https://github.com/samiranghosh04/new-grad-tech-roles--india) — India-specific tracker
+- [Aupply Software Jobs for Freshers](https://www.aupply.com/jobs/india/software-jobs-for-freshers) — India software roles with direct employer application links
 - [LinkedIn Jobs](https://www.linkedin.com/jobs/) — Filter by Entry Level, Internship, India
 - [Unstop](https://unstop.com/jobs?batch=2027) — Filter by batch year 2027
 
